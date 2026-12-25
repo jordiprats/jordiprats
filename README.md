@@ -2,6 +2,7 @@
 
 <div align="center">
 <img src="https://media.tenor.com/eQwO6O3VKfAAAAAM/angry-typing.gif" alt="typing" width="30%" />
+<img src="icon.gif" alt="typing" width="30%" />
 </div>
 
 
